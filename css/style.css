@@ -1,0 +1,126 @@
+*{
+    margin: 0; /* Remover a margens da página */
+    padding: 0; /* Remover os espaços entre os elementos */
+    box-sizing: border-box; /* Criar uma caixa na margens */
+}
+
+body {
+    background-color: rgb(211, 251, 255); /* Cor de fundo da página */
+}
+
+.header {
+    background-color: white; /* Cor de fundo */
+    padding: 20px 30px; /* Espaço 20px cima/baixo e 30px esq/direita */
+    display: flex; /* Ativar o Flexbox */
+    align-items: center; /* Alinhamento dos itens */
+    justify-content: space-between; /* Criar espaçamento entre os elementos */
+    margin-bottom: 30px; /* Cria um espaço em baixo do cabeçalho */
+}
+
+.blog__title {
+    font-size: 2rem; /* Tamanho da fonte */
+    font-weight: 700; /*Define a espessura no negrito */
+}
+
+.main {
+    display: flex;
+    padding: 30px;
+    gap: 30px; /* Espaço entre os elementos filhos */
+    align-items: flex-start; /* Alinha os elementos no topo */
+}
+
+.posts {
+    width: 70%; /* Largura 70% dos elementos */
+}
+
+.post--main {
+    width: 100%;
+}
+
+.post--main img{
+    width: 100%;
+    aspect-ratio: 16/8; /* Porporção da Imagem 16/8 */
+    border-radius: 10px;
+}
+
+.post--main .post__title{
+    font-size: 2rem;
+    font-weight: 800;
+    display: block;
+    margin: 8px 0;
+}
+
+.post--recent {
+    padding: 20px;
+    border: 1px solid #ddd; /* Borda do card */
+    border-radius: 5px;
+}
+
+.selection__title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 20px; /* Espaço abaixo do título */
+    display: solid;
+}
+
+.post--generic {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.post--generic img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.post--recent > div {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px)); /* Cria colunas automáticas com mínimo de 200px */
+    gap: 20px;
+}
+
+.post__title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    display: block;
+    margin: 8px;/*espaço acima e abaixo do título*/
+}
+
+.post_description {
+    font: 0.8rem;
+    color: rgba(0,0,0,0.5);/*define transparência*/
+    line-height: 22px;/*define a altura da linha*/
+}
+
+.aside {
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 10px;
+    width: 30%;
+}
+
+.post--most-read > div {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px,1fr));/*colunas automaticas com minimo de 120px*/
+}
+
+.search_section {
+    margin-bottom: 50px;
+}
+
+.search_section input{
+    width: 100%;
+    border: none;
+    background-color: #fefefe;
+    padding: 20px;
+    border: 1px solid #fff;
+    outline: none;/*remove a borda azul quando o input é selecionado*/
+}
+
+.footer {
+    background-color: #fff;
+    text-align: center;
+    padding: 40px;
+    margin-top: 100px;
+}
